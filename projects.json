@@ -1,0 +1,98 @@
+[
+  {
+    "id": "the-crew",
+    "title": "THE CREW",
+    "subtitle": "RowdyHacks XII · Multi-agent AI",
+    "description": "A multi-agent prototype for recognizing social-engineering payment scams by combining conversation, payment and trusted-context signals with explainable risk logic.",
+    "categories": [
+      "ai",
+      "web"
+    ],
+    "technologies": [
+      "React",
+      "FastAPI",
+      "Gemini",
+      "ElevenLabs"
+    ],
+    "highlights": [
+      "AI-assisted signal extraction separated from deterministic risk scoring.",
+      "Intervention logic based on independent evidence and payment context.",
+      "Voice and transcript-based demonstration workflows."
+    ],
+    "github": "https://github.com/FnuRuchika/the-crew",
+    "diagramLabel": "01 / SIGNAL FUSION",
+    "diagram": "the-crew"
+  },
+  {
+    "id": "fincollab",
+    "title": "FinCollab",
+    "subtitle": "Hackathon · Nonprofit finance",
+    "description": "A collaborative finance prototype featuring separate member and donor dashboards, grant tracking, simulated expense approvals and financial reporting.",
+    "categories": [
+      "ai",
+      "web",
+      "data"
+    ],
+    "technologies": [
+      "React",
+      "Tailwind CSS",
+      "Recharts",
+      "Cloudflare Worker"
+    ],
+    "highlights": [
+      "Two-role co-signature logic and duplicate signature prevention.",
+      "CSV/PDF reporting and local financial summaries.",
+      "External AI integration with a local-summary fallback; mock financial data."
+    ],
+    "github": "https://github.com/FnuRuchika/fincollab",
+    "diagramLabel": "02 / FUNDING WORKFLOW",
+    "diagram": "fincollab"
+  },
+  {
+    "id": "voice2code",
+    "title": "Voice2Code",
+    "subtitle": "Code Quantum · Accessible technology",
+    "description": "A voice-first Python coding prototype that transcribes speech with Whisper and converts supported command patterns into Python snippets.",
+    "categories": [
+      "ai"
+    ],
+    "technologies": [
+      "Python",
+      "Whisper",
+      "Streamlit",
+      "Regex"
+    ],
+    "highlights": [
+      "Cached speech model, WAV recording and deterministic command templates.",
+      "Session state for incremental code generation, undo and export.",
+      "Local execution is not sandboxed; public deployment requires isolation."
+    ],
+    "github": "https://github.com/FnuRuchika/voice2code",
+    "diagramLabel": "03 / SPEECH TO CODE",
+    "diagram": "voice2code"
+  },
+  {
+    "id": "safedrive",
+    "title": "SafeDrive",
+    "subtitle": "Computer vision · Research prototype",
+    "description": "A webcam-based prototype that detects visible eye closure and yawning cues using facial landmark geometry and issues audio and visual alerts.",
+    "categories": [
+      "ai",
+      "vision"
+    ],
+    "technologies": [
+      "Python",
+      "OpenCV",
+      "dlib",
+      "Streamlit"
+    ],
+    "highlights": [
+      "68-point landmark predictor and eye/mouth aspect ratios.",
+      "Frame counters and shared alert cooldown.",
+      "Educational prototype, not a validated driving safety system."
+    ],
+    "github": "https://github.com/FnuRuchika/SafeDriveDrowsinessDetection",
+    "diagramLabel": "04 / FACIAL LANDMARKS",
+    "diagram": "safedrive"
+  }
+]
