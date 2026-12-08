@@ -8,3 +8,6 @@
 
 /* Project loading and fallback states */
 .project-status{grid-column:1/-1;color:var(--muted);padding:18px 0}.project-feature .diagram-fallback{font:600 22px ui-monospace,monospace;color:var(--accent2);z-index:1}.project-feature .diagram-label{max-width:calc(100% - 32px)}
+
+/* Availability and progressive résumé download */
+.hero .availability{display:flex;align-items:center;gap:9px;font-size:13px;color:var(--accent);font-weight:600;margin:-8px 0 22px}.btn[hidden]{display:none!important}#certifications .work-card h3{margin:7px 0 0}

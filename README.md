@@ -38,7 +38,7 @@ Example project record:
 - Name, experience, skills, education and contact: edit index.html.
 - Design: edit styles.css.
 - Features: edit script.js.
-- Printable résumé: edit the `print-only` section in index.html. The Print / save résumé button uses browser printing. A separate verified résumé PDF has not been added. To use one later, upload it as resume.pdf and replace the print button with an anchor to ./resume.pdf.
+- Printable résumé: edit the `print-only` section in index.html. The Print / save résumé button uses browser printing. Upload your latest approved public résumé as `resume.pdf` in the repository root. The website automatically enables Download résumé when the PDF is available; otherwise the print button remains. The downloaded file is the actual PDF, not a generated printout. To update it, replace resume.pdf with the new file using the same name. Review contact details before publishing.
 
 New visitors see light mode by default. The theme toggle remembers an explicitly chosen dark or light theme locally.
 

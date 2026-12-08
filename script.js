@@ -120,5 +120,16 @@
 
   document.querySelectorAll("[data-print]").forEach(button => button.addEventListener("click", () => window.print()));
   document.getElementById("year").textContent = new Date().getFullYear();
+  // Enable the original PDF download when the file is present; otherwise retain print.
+  async function enableResumeDownload() {
+    try {
+      const response = await fetch("./resume.pdf", { method: "HEAD", cache: "no-cache" });
+      if (response.ok && (response.headers.get("content-type") || "").includes("application/pdf")) {
+        document.getElementById("resume-download").hidden = false;
+        document.getElementById("resume-print").hidden = true;
+      }
+    } catch { /* Printable résumé remains available. */ }
+  }
+  enableResumeDownload();
   loadProjects();
 })();
